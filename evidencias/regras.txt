@@ -1,0 +1,22 @@
+✔ O início é uma capa da redação com perfil de leitor (1.6412ms)
+✔ Pedido sem concessão · revisao (0.4226ms)
+✔ Pedido sem concessão · permanente (0.0723ms)
+✔ Pedido sem concessão · nenhuma (0.066ms)
+✔ O leitor não pode editar, restaurar ou encerrar (0.1599ms)
+✔ O plantão autoriza edição sem alterar o jornal (1.0011ms)
+✔ Manchetes vazias, curtas, longas ou com marcação são recusadas (0.2464ms)
+✔ A assinatura é sempre SPHUNTER (0.1924ms)
+✔ Restaurar preserva a auditoria e permite a republicação (0.1919ms)
+✔ A revogação preserva a assinatura e bloqueia a publicação (0.208ms)
+✔ Conflito entre abas não sobrescreve a última mudança (0.0872ms)
+✔ Reiniciar limpa a capa atual, mantendo até 100 eventos (0.3138ms)
+✔ O relatório distingue processo parcial e conclusão (0.053ms)
+✔ Servidor local separa navegadores e controla o estado em memória (58.4546ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.544

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR" data-modo="offline">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101215">
+  <title>O Farol • Missão 33 — SPHUNTER</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="modelo.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="faixa">
+      <a class="marca" href="#redacao" aria-label="SPHUNTER, voltar à redação"><img src="assets/marca.svg" alt="">SPHUNTER</a>
+      <nav aria-label="Menu principal">
+        <a href="#redacao"><i data-ico="dashboard"></i>Redação</a>
+        <a href="#historico"><i data-ico="history"></i>Histórico</a>
+        <a href="#evidencias"><i data-ico="folder"></i>Evidências</a>
+      </nav>
+      <div class="sistema">
+        <span class="online"><b></b>Simulação local</span>
+        <button data-acao="guia" class="ajuda" aria-label="Como funciona" title="Como funciona"><i data-ico="help"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="redacao" class="bancada" aria-label="Sala de redação">
+      <section class="mesa" aria-label="Jornal O Farol">
+        <div class="barra">
+          <div><i data-ico="paper"></i><span id="status">Capa do jornal</span></div>
+          <button data-acao="ampliar" title="Abrir em modo de leitura"><i data-ico="expand"></i>Ampliar</button>
+        </div>
+        <div class="folhas">
+          <article class="jornal" id="jornal">
+            <div class="mast">
+              <div class="local"><strong>São Paulo</strong><span>Brasil</span></div>
+              <div class="nome">O Farol</div>
+              <div class="edicao"><strong>Ano I</strong><span>Nº 033</span></div>
+            </div>
+            <div class="datario"><time></time><span>Jornal independente</span><span>Edição especial</span></div>
+            <img src="assets/paulista.webp" class="arte" width="1540" height="551" alt="Gravura em azul e laranja dos prédios e antenas de São Paulo ao pôr do sol">
+            <div class="categoria"><span></span>Cultura urbana</div>
+            <h2 class="manchete">A cidade em outra frequência</h2>
+            <p class="linha-fina">Entre antenas e arranha-céus, rádios de bairro devolvem às ruas de São Paulo o som das suas próprias histórias.</p>
+            <div class="rodape">
+              <div class="autor"><i data-ico="feather"></i><span>Por <strong class="assinatura">Redação O Farol</strong></span></div>
+              <button data-acao="ler">Ler reportagem <i data-ico="arrowup"></i></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <aside class="console" id="console" aria-label="Controles da missão">
+        <div class="barra">
+          <div><i data-ico="sliders"></i>Painel da missão</div>
+          <button data-acao="reiniciar" title="Voltar à capa original"><i data-ico="reset"></i>Reiniciar</button>
+        </div>
+        <section class="painel" id="painel" tabindex="-1"></section>
+      </aside>
+    </section>
+    <section id="historico" class="interna" hidden></section>
+    <section id="evidencias" class="interna" hidden></section>
+    <div id="falha" role="alert" hidden></div>
+    <div id="atalho" hidden></div>
+  </main>
+  <footer><span>SPHUNTER <b>/</b> LAB 33</span><span id="modo"></span></footer>
+  <dialog id="janela" aria-labelledby="cabecalho"></dialog>
+  <div id="aviso" role="status" aria-live="polite"></div>
+  <noscript>Ative o JavaScript para usar o laboratório.</noscript>
+</body>
+</html>
